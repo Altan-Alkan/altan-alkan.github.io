@@ -14,6 +14,16 @@ h1{font:500 clamp(52px,7vw,94px)/.96 var(--serif);letter-spacing:-.055em;margin:
 .areas{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.area{padding:28px 22px 31px 0;border-right:1px solid var(--line)}.area:not(:first-child){padding-left:22px}.area:last-child{border-right:0}.num{color:var(--gold);font-size:10px;letter-spacing:.15em}.area h3{font:24px var(--serif);font-weight:400;margin:18px 0 9px}.area p{color:#99958d;font-size:11px;line-height:1.7;margin:0}
 .karagoz{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.karagoz-mark{font:italic clamp(32px,5vw,58px)/1.1 var(--serif);color:#e5e0d7}.quote{text-align:center;padding:105px 0}.quote blockquote{font:italic clamp(27px,4vw,43px)/1.35 var(--serif);max-width:780px;margin:0 auto;color:#e5e0d7}.quote .byline{color:var(--gold);font-size:9px;letter-spacing:.22em;margin-top:27px;text-transform:uppercase}
 footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify-content:space-between;color:#89857e;font-size:10px;letter-spacing:.1em}
+
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.gallery figure{margin:0;min-width:0}
+.gallery img{display:block;width:100%;height:320px;object-fit:cover;background:#242321;filter:grayscale(100%);transition:filter .25s,transform .25s}
+.gallery img:hover{filter:grayscale(0);transform:translateY(-3px)}
+.gallery figcaption{padding:12px 0 0;color:#c1bdb5;font:15px/1.4 var(--serif)}
+.gallery .subcaption{display:block;color:#8f8b84;font:10px/1.6 var(--sans);letter-spacing:.08em;margin-top:5px}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.gallery img{height:230px}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:420px}}
+
 @media(max-width:760px){.wrap{width:min(100% - 38px,560px)}header{padding:23px 0;align-items:flex-start;flex-direction:column}.hero{min-height:0;grid-template-columns:1fr;gap:38px;padding:58px 0 65px}.hero-image{width:88%;margin:0 0 0 auto}.hero-image img{max-height:580px}.about-grid,.acting-grid,.karagoz{grid-template-columns:1fr;gap:35px}.about-grid img{max-height:500px;width:85%}.areas{grid-template-columns:repeat(2,1fr)}.area{border-bottom:1px solid var(--line);padding:22px 15px 24px 0}.area:nth-child(2){border-right:0}.area:nth-child(3){padding-left:0;border-bottom:0}.area:nth-child(4){border-right:0;border-bottom:0}.quote{padding:75px 0}footer{gap:15px;flex-direction:column}}
 
 .reel video{display:block;width:100%;height:100%;min-height:280px;object-fit:contain;background:#080808;border-radius:inherit}
@@ -27,9 +37,26 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify
 
 <section class="section" id="oyunculuk"><div class="acting-grid"><div><div class="section-kicker">Oyunculuk portfolyosu</div><h2>Kamera önünde ve sahnede.</h2><p class="body-copy">Tiyatro, sinema ve televizyon çalışmalarından seçilmiş görüntüler.</p><div class="reel"><video controls preload="metadata" playsinline poster="assets/altan-alkan-oyunculuk-portresi.jpg"><source src="assets/showreel-altan-alkan.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video></div><p class="note">Altan Alkan — Showreel</p></div><div class="portrait-frame"><img src="assets/altan-alkan-oyunculuk-portresi.jpg" alt="Altan Alkan — oyunculuk portresi"></div></div></section>
 
+<section class="section" id="oyunculuk-arsivi">
+<div class="section-kicker">Sahneden fotoğraflar</div>
+<h2>Oyunculuk arşivi</h2>
+<p class="body-copy">Farklı dönemlerden sahne ve tiyatro çalışmalarından seçilmiş fotoğraflar.</p>
+<div class="gallery">
+<figure><img src="assets/generalbesekim2.jpeg" alt="Generallerin Beş Çayı oyunundan sahne fotoğrafı"><figcaption>Generallerin Beş Çayı<span class="subcaption">Ankara Sanat Tiyatrosu · General Lenvers de Laveste</span></figcaption></figure>
+<figure><img src="assets/generaşbesekim6.jpg" alt="Generallerin Beş Çayı oyunundan ikinci sahne fotoğrafı"><figcaption>Generallerin Beş Çayı<span class="subcaption">Ankara Sanat Tiyatrosu</span></figcaption></figure>
+<figure><img src="assets/bessevimaptrmnı6767.JPG" alt="Beş Sevim Apartmanı oyunundan fotoğraf"><figcaption>Beş Sevim Apartmanı<span class="subcaption">Tiyatro arşivi</span></figcaption></figure>
+<figure><img src="assets/gzliorgut2.jpg" alt="Gizli Örgüt Nasıl Kurulur oyunundan fotoğraf"><figcaption>Gizli Örgüt Nasıl Kurulur?<span class="subcaption">Tiyatro arşivi</span></figcaption></figure>
+<figure><img src="assets/büyücühoca1986.jpg" alt="Büyücü Hoca oyunundan 1986 tarihli fotoğraf"><figcaption>Büyücü Hoca<span class="subcaption">1986 · Altındağ Belediyesi Gençlik Tiyatrosu</span></figcaption></figure>
+<figure><img src="assets/ilktiyatroresmim.jpg" alt="Altan Alkan'ın ilk tiyatro yıllarından fotoğraf"><figcaption>İlk tiyatro yılları<span class="subcaption">Kişisel arşiv</span></figcaption></figure>
+<figure><img src="assets/ata.jpg" alt="Atatürk Oratoryosu döneminden arşiv fotoğrafı"><figcaption>Atatürk Oratoryosu<span class="subcaption">İlk sahne çalışmalarından · Altındağ Belediyesi Gençlik Tiyatrosu</span></figcaption></figure>
+</div>
+<p class="note">Oyun adları, tarihler ve görev bilgileri arşiv kayıtları doğrulandıkça ayrıntılandırılacaktır.</p>
+</section>
+
 <section class="section" id="tiyatro"><div class="section-kicker">Sahne çalışmaları</div><h2>Tiyatro ve yönetmenlik</h2><div class="areas"><article class="area"><div class="num">01</div><h3>Ankara Sanat Tiyatrosu</h3><p>Oyunculuk çalışmalarını sürdürüyor. Generallerin Beş Çayı.</p></article><article class="area"><div class="num">02</div><h3>Tiyatro 1112 Garaj</h3><p>2014–2021 oyuncu, yönetmen ve eğitmen.</p></article><article class="area"><div class="num">03</div><h3>TRT ve ekran</h3><p>Televizyon, sinema ve seslendirme çalışmaları.</p></article><article class="area"><div class="num">04</div><h3>Yazarlık</h3><p>Oyunlar, çocuk öyküleri ve gölge oyunu metinleri.</p></article></div></section>
 
-<section class="section" id="karagoz"><div class="karagoz"><div><div class="section-kicker">Tiyatro Hayal Perdesi</div><h2>Karagöz geleneği, yaşayan sahne.</h2><p class="body-copy">1998 yılında kurulan Tiyatro Hayal Perdesi, çalışmalarını Karagöz ve gölge oyunu geleneği üzerinden sürdürmektedir. Bu bölümde oyunlar, sahne fotoğrafları, yapım notları ve geleneksel gölge tiyatrosuna ilişkin çalışmalar yer alacaktır.</p></div><div class="karagoz-mark">Karagöz<br><span style="color:var(--gold)">ve Hacivat</span></div></div></section>
+<section class="section" id="karagoz"><div class="karagoz"><div><div class="section-kicker">Tiyatro Hayal Perdesi</div><h2>Karagöz geleneği, yaşayan sahne.</h2><p class="body-copy">1998 yılında kurulan Tiyatro Hayal Perdesi, çalışmalarını Karagöz ve gölge oyunu geleneği üzerinden sürdürmektedir. Bu bölümde oyunlar, sahne fotoğrafları, yapım notları ve geleneksel gölge tiyatrosuna ilişkin çalışmalar yer alacaktır.</p></div><div class="karagoz-mark">Karagöz<br><span style="color:var(--gold)">ve Hacivat</span></div></div><div class="gallery"><figure><img src="assets/karagozeski7.png" alt="Tiyatro Hayal Perdesi Karagöz arşivinden fotoğraf"><figcaption>Karagöz arşivi<span class="subcaption">Tiyatro Hayal Perdesi</span></figcaption></figure></div>
+</section>
 
 <section class="section" id="diksiyon"><div class="section-kicker">Eğitim</div><h2>Diksiyon ve etkili konuşma</h2><p class="body-copy">Mustafa Kemal Üniversitesi ve Başkent Üniversitesi'ndeki eğitim çalışmaları; Sadri Alışık Akademi ve Truva Akademi'deki eğitmenlik deneyimi.</p></section>
 <section class="section" id="yazilar"><div class="section-kicker">Yazınsal çalışmalar</div><h2>Yazılar ve yayınlar</h2><p class="body-copy">Tiyatro oyunları, Karagöz metinleri, çocuk kitapları ve öyküler.</p></section>
